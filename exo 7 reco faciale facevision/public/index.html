@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>TP Attention Apprenants - Azure Face API</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    #video {
+      border: 2px solid #333;
+      border-radius: 8px;
+      width: 480px;
+      height: 360px;
+      background: #000;
+    }
+    #status {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    .label {
+      font-weight: bold;
+    }
+    .present-true { color: green; }
+    .present-false { color: red; }
+    .attentive-true { color: green; }
+    .attentive-false { color: orange; }
+  </style>
+</head>
+<body>
+  <h1>TP - Détection d'attention (Azure Face API)</h1>
+
+  <button id="startBtn">Démarrer la caméra</button>
+  <button id="stopBtn" disabled>Arrêter</button>
+
+  <div>
+    <video id="video" autoplay playsinline></video>
+    <canvas id="canvas" width="480" height="360" style="display:none;"></canvas>
+  </div>
+
+  <div id="status">
+    <div><span class="label">Présence :</span> <span id="presenceValue">-</span></div>
+    <div><span class="label">Attention :</span> <span id="attentionValue">-</span></div>
+    <div><span class="label">Identité :</span> <span id="identityValue">-</span></div>
+    <div><span class="label">Confiance :</span> <span id="confidenceValue">-</span></div>
+    <div><span class="label">Dernière mise à jour :</span> <span id="lastUpdate">-</span></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
