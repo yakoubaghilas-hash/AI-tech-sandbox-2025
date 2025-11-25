@@ -5,8 +5,8 @@ const app = express();
 app.use(express.json());
 
 // Variables d'environnement (on les passera au container)
-const OPENAI_ENDPOINT = "https://openai-lu1.openai.azure.com/"; // ex: https://openai-lu1.openai.azure.com
-const OPENAI_KEY = "Em8byYWC8C5UWzqkG4i2bddrJYXfZT9Lmv4XvpKMMRP9M2FejwvFJQQJ99BKAC5T7U2XJ3w3AAABACOGekOH";
+const OPENAI_ENDPOINT = "https://sdfsdfsfd.openai.azure.com/"; // ex: https://openai-lu1.openai.azure.com
+const OPENAI_KEY = "bLxbP1klDFp4q9QHxEUUcfkQQHzgbqanHZIzZjJKqWWL6DKKv4NeJQQJ99BKAC5T7U2XJ3w3AAABACOGtcYO";
 const OPENAI_DEPLOYMENT = process.env.OPENAI_DEPLOYMENT || "gpt-4o-mini";
 
 app.post('/interpret', async (req, res) => {

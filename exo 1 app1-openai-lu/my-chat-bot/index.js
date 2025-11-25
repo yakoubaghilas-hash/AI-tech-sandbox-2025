@@ -38,6 +38,7 @@ const botFrameworkAuthentication = createBotFrameworkAuthenticationFromConfigura
 // Create adapter
 const adapter = new CloudAdapter(botFrameworkAuthentication);
 
+
 // Catch-all for errors
 adapter.onTurnError = async (context, error) => {
     console.error(`\n [onTurnError] unhandled error: ${error}`);
