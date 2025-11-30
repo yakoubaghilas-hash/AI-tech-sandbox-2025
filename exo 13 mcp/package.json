@@ -1,0 +1,13 @@
+{
+  "name": "exo-13-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node mcp-http-server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "body-parser": "^2.2.1",
+    "express": "^5.1.0"
+  }
+}
